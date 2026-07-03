@@ -1,0 +1,15 @@
+# Install PyTorch (CUDA) FIRST, from the PyTorch index, then this file:
+#
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#   pip install -r requirements.txt
+#
+# The cu121 wheels run on the RTX 3060 (driver 546.80 / CUDA 12.3). On a CPU-only
+# machine install plain `pip install torch` instead.
+torch>=2.2
+numpy>=1.26
+opencv-python>=4.9
+Pillow>=10.2
+matplotlib>=3.8
+python-dotenv>=1.0
+tqdm>=4.66
+requests>=2.31

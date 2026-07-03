@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CRNN_OCR generated artefacts (not committed)
+/data
+/outputs
+/article
